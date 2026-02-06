@@ -1,0 +1,26 @@
+[0.007s] Invoking command in '/home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/build/custom_explorer': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/build/custom_explorer -- -j16 -l16
+[0.033s] [35m[1mConsolidate compiler generated dependencies of target explorer[0m
+[0.045s] [ 50%] [32mBuilding CXX object CMakeFiles/explorer.dir/src/explorer_node.cpp.o[0m
+[7.176s] [100%] [32m[1mLinking CXX executable explorer[0m
+[8.479s] [100%] Built target explorer
+[8.486s] Invoked command in '/home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/build/custom_explorer' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/build/custom_explorer -- -j16 -l16
+[8.493s] Invoking command in '/home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/build/custom_explorer': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/build/custom_explorer
+[8.497s] -- Install configuration: ""
+[8.497s] -- Execute custom install script
+[8.498s] -- Symlinking: /home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/install/custom_explorer/lib/custom_explorer/explorer
+[8.503s] -- Symlinking: /home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/install/custom_explorer/share/ament_index/resource_index/package_run_dependencies/custom_explorer
+[8.508s] -- Symlinking: /home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/install/custom_explorer/share/ament_index/resource_index/parent_prefix_path/custom_explorer
+[8.513s] -- Symlinking: /home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/install/custom_explorer/share/custom_explorer/environment/ament_prefix_path.sh
+[8.519s] -- Symlinking: /home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/install/custom_explorer/share/custom_explorer/environment/ament_prefix_path.dsv
+[8.524s] -- Symlinking: /home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/install/custom_explorer/share/custom_explorer/environment/path.sh
+[8.529s] -- Symlinking: /home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/install/custom_explorer/share/custom_explorer/environment/path.dsv
+[8.535s] -- Symlinking: /home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/install/custom_explorer/share/custom_explorer/local_setup.bash
+[8.540s] -- Symlinking: /home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/install/custom_explorer/share/custom_explorer/local_setup.sh
+[8.546s] -- Symlinking: /home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/install/custom_explorer/share/custom_explorer/local_setup.zsh
+[8.551s] -- Symlinking: /home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/install/custom_explorer/share/custom_explorer/local_setup.dsv
+[8.557s] -- Symlinking: /home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/install/custom_explorer/share/custom_explorer/package.dsv
+[8.562s] -- Symlinking: /home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/install/custom_explorer/share/ament_index/resource_index/packages/custom_explorer
+[8.567s] -- Symlinking: /home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/install/custom_explorer/share/custom_explorer/cmake/custom_explorerConfig.cmake
+[8.573s] -- Symlinking: /home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/install/custom_explorer/share/custom_explorer/cmake/custom_explorerConfig-version.cmake
+[8.578s] -- Symlinking: /home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/install/custom_explorer/share/custom_explorer/package.xml
+[8.584s] Invoked command in '/home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/build/custom_explorer' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/build/custom_explorer

@@ -1,0 +1,119 @@
+[0.000000] (-) TimerEvent: {}
+[0.000308] (custom_explorer) JobQueued: {'identifier': 'custom_explorer', 'dependencies': OrderedDict()}
+[0.000404] (custom_explorer) JobStarted: {'identifier': 'custom_explorer'}
+[0.005022] (custom_explorer) JobProgress: {'identifier': 'custom_explorer', 'progress': 'cmake'}
+[0.005379] (custom_explorer) JobProgress: {'identifier': 'custom_explorer', 'progress': 'build'}
+[0.005961] (custom_explorer) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/build/custom_explorer', '--', '-j16', '-l16'], 'cwd': '/home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/build/custom_explorer', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('PYTHON_BASIC_REPL', '1'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en'), ('USER', 'twim'), ('LC_TIME', 'en_US.UTF-8'), ('XDG_SESSION_TYPE', 'x11'), ('GIT_ASKPASS', '/usr/share/antigravity/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('ANTIGRAVITY_CLI_ALIAS', 'agy'), ('HOME', '/home/twim'), ('CHROME_DESKTOP', 'antigravity.desktop'), ('TERM_PROGRAM_VERSION', '1.107.0'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/antigravity.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('PAGER', 'cat'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/antigravity/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'en_US.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/antigravity/antigravity'), ('MANAGERPID', '1867'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('SYSTEMD_EXEC_PID', '2124'), ('BUNDLED_DEBUGPY_PATH', '/home/twim/.antigravity/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/libs/debugpy'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('ANTIGRAVITY_AGENT', '1'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '15324'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'twim'), ('JOURNAL_STREAM', '8:12659'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'twim'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/twim/.local/bin:/opt/ros/humble/bin:/home/twim/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/twim/.antigravity/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/scripts/noConfigScripts'), ('SESSION_MANAGER', 'local/twim:@/tmp/.ICE-unix/2099,unix/twim:/tmp/.ICE-unix/2099'), ('INVOCATION_ID', '95ac1bf6b342484fa6932c125c0f57aa'), ('PAPERSIZE', 'letter'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'en_US.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':1'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/twim/.antigravity/extensions/ms-python.debugpy-2025.18.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-40ebdf2e36d78842.txt'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('PYTHONSTARTUP', '/home/twim/.config/Antigravity/User/workspaceStorage/66224a17a6beea932e8a61205e9a47bf/ms-python.python/pythonrc.py'), ('LC_TELEPHONE', 'en_US.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-edfb9d0f9d.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'en_US.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'en_US.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'en_US.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/build/custom_explorer'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'en_US.UTF-8'), ('LC_PAPER', 'en_US.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.033218] (custom_explorer) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target explorer\x1b[0m\n'}
+[0.045249] (custom_explorer) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/explorer.dir/src/explorer_node.cpp.o\x1b[0m\n'}
+[0.099921] (-) TimerEvent: {}
+[0.200134] (-) TimerEvent: {}
+[0.300396] (-) TimerEvent: {}
+[0.400693] (-) TimerEvent: {}
+[0.501123] (-) TimerEvent: {}
+[0.601353] (-) TimerEvent: {}
+[0.701621] (-) TimerEvent: {}
+[0.801847] (-) TimerEvent: {}
+[0.902112] (-) TimerEvent: {}
+[1.002374] (-) TimerEvent: {}
+[1.102629] (-) TimerEvent: {}
+[1.202915] (-) TimerEvent: {}
+[1.303195] (-) TimerEvent: {}
+[1.403452] (-) TimerEvent: {}
+[1.503706] (-) TimerEvent: {}
+[1.603942] (-) TimerEvent: {}
+[1.704199] (-) TimerEvent: {}
+[1.804458] (-) TimerEvent: {}
+[1.904718] (-) TimerEvent: {}
+[2.004914] (-) TimerEvent: {}
+[2.105167] (-) TimerEvent: {}
+[2.205447] (-) TimerEvent: {}
+[2.305707] (-) TimerEvent: {}
+[2.405970] (-) TimerEvent: {}
+[2.506231] (-) TimerEvent: {}
+[2.606488] (-) TimerEvent: {}
+[2.706780] (-) TimerEvent: {}
+[2.807167] (-) TimerEvent: {}
+[2.907422] (-) TimerEvent: {}
+[3.007685] (-) TimerEvent: {}
+[3.107956] (-) TimerEvent: {}
+[3.208210] (-) TimerEvent: {}
+[3.308480] (-) TimerEvent: {}
+[3.408812] (-) TimerEvent: {}
+[3.509087] (-) TimerEvent: {}
+[3.609358] (-) TimerEvent: {}
+[3.709617] (-) TimerEvent: {}
+[3.809880] (-) TimerEvent: {}
+[3.910142] (-) TimerEvent: {}
+[4.010387] (-) TimerEvent: {}
+[4.110655] (-) TimerEvent: {}
+[4.210950] (-) TimerEvent: {}
+[4.311169] (-) TimerEvent: {}
+[4.411428] (-) TimerEvent: {}
+[4.511675] (-) TimerEvent: {}
+[4.611946] (-) TimerEvent: {}
+[4.712184] (-) TimerEvent: {}
+[4.812447] (-) TimerEvent: {}
+[4.912709] (-) TimerEvent: {}
+[5.012945] (-) TimerEvent: {}
+[5.113229] (-) TimerEvent: {}
+[5.213512] (-) TimerEvent: {}
+[5.313799] (-) TimerEvent: {}
+[5.414093] (-) TimerEvent: {}
+[5.514319] (-) TimerEvent: {}
+[5.614600] (-) TimerEvent: {}
+[5.714853] (-) TimerEvent: {}
+[5.815077] (-) TimerEvent: {}
+[5.915299] (-) TimerEvent: {}
+[6.015580] (-) TimerEvent: {}
+[6.115837] (-) TimerEvent: {}
+[6.216101] (-) TimerEvent: {}
+[6.316371] (-) TimerEvent: {}
+[6.416635] (-) TimerEvent: {}
+[6.516880] (-) TimerEvent: {}
+[6.617160] (-) TimerEvent: {}
+[6.717451] (-) TimerEvent: {}
+[6.817731] (-) TimerEvent: {}
+[6.917946] (-) TimerEvent: {}
+[7.018248] (-) TimerEvent: {}
+[7.118584] (-) TimerEvent: {}
+[7.176242] (custom_explorer) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable explorer\x1b[0m\n'}
+[7.218699] (-) TimerEvent: {}
+[7.318969] (-) TimerEvent: {}
+[7.419247] (-) TimerEvent: {}
+[7.519507] (-) TimerEvent: {}
+[7.619757] (-) TimerEvent: {}
+[7.720002] (-) TimerEvent: {}
+[7.820325] (-) TimerEvent: {}
+[7.920612] (-) TimerEvent: {}
+[8.021079] (-) TimerEvent: {}
+[8.121332] (-) TimerEvent: {}
+[8.221672] (-) TimerEvent: {}
+[8.321931] (-) TimerEvent: {}
+[8.422245] (-) TimerEvent: {}
+[8.479430] (custom_explorer) StdoutLine: {'line': b'[100%] Built target explorer\n'}
+[8.486620] (custom_explorer) CommandEnded: {'returncode': 0}
+[8.487120] (custom_explorer) JobProgress: {'identifier': 'custom_explorer', 'progress': 'install'}
+[8.492613] (custom_explorer) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/build/custom_explorer'], 'cwd': '/home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/build/custom_explorer', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('PYTHON_BASIC_REPL', '1'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en'), ('USER', 'twim'), ('LC_TIME', 'en_US.UTF-8'), ('XDG_SESSION_TYPE', 'x11'), ('GIT_ASKPASS', '/usr/share/antigravity/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('ANTIGRAVITY_CLI_ALIAS', 'agy'), ('HOME', '/home/twim'), ('CHROME_DESKTOP', 'antigravity.desktop'), ('TERM_PROGRAM_VERSION', '1.107.0'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/antigravity.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('PAGER', 'cat'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/antigravity/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'en_US.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/antigravity/antigravity'), ('MANAGERPID', '1867'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('SYSTEMD_EXEC_PID', '2124'), ('BUNDLED_DEBUGPY_PATH', '/home/twim/.antigravity/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/libs/debugpy'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('ANTIGRAVITY_AGENT', '1'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '15324'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'twim'), ('JOURNAL_STREAM', '8:12659'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'twim'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/twim/.local/bin:/opt/ros/humble/bin:/home/twim/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/twim/.antigravity/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/scripts/noConfigScripts'), ('SESSION_MANAGER', 'local/twim:@/tmp/.ICE-unix/2099,unix/twim:/tmp/.ICE-unix/2099'), ('INVOCATION_ID', '95ac1bf6b342484fa6932c125c0f57aa'), ('PAPERSIZE', 'letter'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'en_US.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':1'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/twim/.antigravity/extensions/ms-python.debugpy-2025.18.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-40ebdf2e36d78842.txt'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('PYTHONSTARTUP', '/home/twim/.config/Antigravity/User/workspaceStorage/66224a17a6beea932e8a61205e9a47bf/ms-python.python/pythonrc.py'), ('LC_TELEPHONE', 'en_US.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-edfb9d0f9d.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'en_US.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'en_US.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'en_US.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/build/custom_explorer'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'en_US.UTF-8'), ('LC_PAPER', 'en_US.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[8.497376] (custom_explorer) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[8.497658] (custom_explorer) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[8.497954] (custom_explorer) StdoutLine: {'line': b'-- Symlinking: /home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/install/custom_explorer/lib/custom_explorer/explorer\n'}
+[8.503210] (custom_explorer) StdoutLine: {'line': b'-- Symlinking: /home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/install/custom_explorer/share/ament_index/resource_index/package_run_dependencies/custom_explorer\n'}
+[8.508176] (custom_explorer) StdoutLine: {'line': b'-- Symlinking: /home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/install/custom_explorer/share/ament_index/resource_index/parent_prefix_path/custom_explorer\n'}
+[8.513680] (custom_explorer) StdoutLine: {'line': b'-- Symlinking: /home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/install/custom_explorer/share/custom_explorer/environment/ament_prefix_path.sh\n'}
+[8.519227] (custom_explorer) StdoutLine: {'line': b'-- Symlinking: /home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/install/custom_explorer/share/custom_explorer/environment/ament_prefix_path.dsv\n'}
+[8.522307] (-) TimerEvent: {}
+[8.524352] (custom_explorer) StdoutLine: {'line': b'-- Symlinking: /home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/install/custom_explorer/share/custom_explorer/environment/path.sh\n'}
+[8.529522] (custom_explorer) StdoutLine: {'line': b'-- Symlinking: /home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/install/custom_explorer/share/custom_explorer/environment/path.dsv\n'}
+[8.534828] (custom_explorer) StdoutLine: {'line': b'-- Symlinking: /home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/install/custom_explorer/share/custom_explorer/local_setup.bash\n'}
+[8.540691] (custom_explorer) StdoutLine: {'line': b'-- Symlinking: /home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/install/custom_explorer/share/custom_explorer/local_setup.sh\n'}
+[8.546098] (custom_explorer) StdoutLine: {'line': b'-- Symlinking: /home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/install/custom_explorer/share/custom_explorer/local_setup.zsh\n'}
+[8.551524] (custom_explorer) StdoutLine: {'line': b'-- Symlinking: /home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/install/custom_explorer/share/custom_explorer/local_setup.dsv\n'}
+[8.557265] (custom_explorer) StdoutLine: {'line': b'-- Symlinking: /home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/install/custom_explorer/share/custom_explorer/package.dsv\n'}
+[8.562454] (custom_explorer) StdoutLine: {'line': b'-- Symlinking: /home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/install/custom_explorer/share/ament_index/resource_index/packages/custom_explorer\n'}
+[8.567485] (custom_explorer) StdoutLine: {'line': b'-- Symlinking: /home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/install/custom_explorer/share/custom_explorer/cmake/custom_explorerConfig.cmake\n'}
+[8.572984] (custom_explorer) StdoutLine: {'line': b'-- Symlinking: /home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/install/custom_explorer/share/custom_explorer/cmake/custom_explorerConfig-version.cmake\n'}
+[8.578016] (custom_explorer) StdoutLine: {'line': b'-- Symlinking: /home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/install/custom_explorer/share/custom_explorer/package.xml\n'}
+[8.584534] (custom_explorer) CommandEnded: {'returncode': 0}
+[8.606224] (custom_explorer) JobEnded: {'identifier': 'custom_explorer', 'rc': 0}
+[8.606688] (-) EventReactorShutdown: {}

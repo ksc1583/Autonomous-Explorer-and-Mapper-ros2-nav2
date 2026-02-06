@@ -1,0 +1,173 @@
+[0.000000] (-) TimerEvent: {}
+[0.000169] (custom_explorer) JobQueued: {'identifier': 'custom_explorer', 'dependencies': OrderedDict()}
+[0.000227] (custom_explorer) JobStarted: {'identifier': 'custom_explorer'}
+[0.019034] (custom_explorer) JobProgress: {'identifier': 'custom_explorer', 'progress': 'cmake'}
+[0.019427] (custom_explorer) Command: {'cmd': ['/usr/bin/cmake', '/home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/install/custom_explorer'], 'cwd': '/home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/build/custom_explorer', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('PYTHON_BASIC_REPL', '1'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en'), ('USER', 'twim'), ('LC_TIME', 'en_US.UTF-8'), ('XDG_SESSION_TYPE', 'x11'), ('GIT_ASKPASS', '/usr/share/antigravity/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('ANTIGRAVITY_CLI_ALIAS', 'agy'), ('HOME', '/home/twim'), ('CHROME_DESKTOP', 'antigravity.desktop'), ('TERM_PROGRAM_VERSION', '1.107.0'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/antigravity.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('PAGER', 'cat'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/antigravity/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'en_US.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/antigravity/antigravity'), ('MANAGERPID', '1867'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('SYSTEMD_EXEC_PID', '2124'), ('BUNDLED_DEBUGPY_PATH', '/home/twim/.antigravity/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/libs/debugpy'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('ANTIGRAVITY_AGENT', '1'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '15324'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'twim'), ('JOURNAL_STREAM', '8:12659'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'twim'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/twim/.local/bin:/opt/ros/humble/bin:/home/twim/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/twim/.antigravity/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/scripts/noConfigScripts'), ('SESSION_MANAGER', 'local/twim:@/tmp/.ICE-unix/2099,unix/twim:/tmp/.ICE-unix/2099'), ('INVOCATION_ID', '95ac1bf6b342484fa6932c125c0f57aa'), ('PAPERSIZE', 'letter'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'en_US.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':1'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/twim/.antigravity/extensions/ms-python.debugpy-2025.18.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-40ebdf2e36d78842.txt'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('PYTHONSTARTUP', '/home/twim/.config/Antigravity/User/workspaceStorage/66224a17a6beea932e8a61205e9a47bf/ms-python.python/pythonrc.py'), ('LC_TELEPHONE', 'en_US.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-edfb9d0f9d.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'en_US.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'en_US.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'en_US.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/build/custom_explorer'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'en_US.UTF-8'), ('LC_PAPER', 'en_US.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.099578] (-) TimerEvent: {}
+[0.200037] (-) TimerEvent: {}
+[0.300295] (-) TimerEvent: {}
+[0.400599] (-) TimerEvent: {}
+[0.500808] (-) TimerEvent: {}
+[0.601091] (-) TimerEvent: {}
+[0.701323] (-) TimerEvent: {}
+[0.801546] (-) TimerEvent: {}
+[0.824862] (custom_explorer) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.901667] (-) TimerEvent: {}
+[1.001893] (-) TimerEvent: {}
+[1.102158] (-) TimerEvent: {}
+[1.202448] (-) TimerEvent: {}
+[1.302877] (-) TimerEvent: {}
+[1.403126] (-) TimerEvent: {}
+[1.503403] (-) TimerEvent: {}
+[1.603675] (-) TimerEvent: {}
+[1.676509] (custom_explorer) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[1.703789] (-) TimerEvent: {}
+[1.733594] (custom_explorer) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[1.803884] (-) TimerEvent: {}
+[1.843427] (custom_explorer) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[1.849043] (custom_explorer) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[1.849438] (custom_explorer) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[1.866866] (custom_explorer) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[1.876352] (custom_explorer) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[1.903974] (-) TimerEvent: {}
+[1.956017] (custom_explorer) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[1.961826] (custom_explorer) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[1.961993] (custom_explorer) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[1.962302] (custom_explorer) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[2.004085] (-) TimerEvent: {}
+[2.020371] (custom_explorer) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[2.104178] (-) TimerEvent: {}
+[2.204399] (-) TimerEvent: {}
+[2.217155] (custom_explorer) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[2.304619] (-) TimerEvent: {}
+[2.397653] (custom_explorer) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[2.404657] (-) TimerEvent: {}
+[2.504880] (-) TimerEvent: {}
+[2.509854] (custom_explorer) StdoutLine: {'line': b'-- Found rclcpp: 16.0.12 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[2.604980] (-) TimerEvent: {}
+[2.664045] (custom_explorer) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.6 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[2.669128] (custom_explorer) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[2.678019] (custom_explorer) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.6 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[2.691553] (custom_explorer) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[2.705040] (-) TimerEvent: {}
+[2.718298] (custom_explorer) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[2.805135] (-) TimerEvent: {}
+[2.833501] (custom_explorer) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[2.838365] (custom_explorer) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[2.905226] (-) TimerEvent: {}
+[3.005493] (-) TimerEvent: {}
+[3.105792] (-) TimerEvent: {}
+[3.151037] (custom_explorer) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[3.172208] (custom_explorer) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[3.202279] (custom_explorer) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[3.205859] (-) TimerEvent: {}
+[3.246751] (custom_explorer) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[3.305957] (-) TimerEvent: {}
+[3.314939] (custom_explorer) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[3.315194] (custom_explorer) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[3.374704] (custom_explorer) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[3.375407] (custom_explorer) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[3.406079] (-) TimerEvent: {}
+[3.497221] (custom_explorer) StdoutLine: {'line': b'-- Found rclcpp_action: 16.0.12 (/opt/ros/humble/share/rclcpp_action/cmake)\n'}
+[3.506160] (-) TimerEvent: {}
+[3.551748] (custom_explorer) StdoutLine: {'line': b'-- Found nav_msgs: 4.8.0 (/opt/ros/humble/share/nav_msgs/cmake)\n'}
+[3.606280] (-) TimerEvent: {}
+[3.610641] (custom_explorer) StdoutLine: {'line': b'-- Found nav2_msgs: 1.1.18 (/opt/ros/humble/share/nav2_msgs/cmake)\n'}
+[3.665023] (custom_explorer) StdoutLine: {'line': b'-- Found tf2_geometry_msgs: 0.25.12 (/opt/ros/humble/share/tf2_geometry_msgs/cmake)\n'}
+[3.706403] (-) TimerEvent: {}
+[3.713836] (custom_explorer) StdoutLine: {'line': b'-- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)\n'}
+[3.715252] (custom_explorer) StdoutLine: {'line': b'-- Found Eigen3: TRUE (found version "3.4.0") \n'}
+[3.715333] (custom_explorer) StdoutLine: {'line': b'-- Ensuring Eigen3 include directory is part of orocos-kdl CMake target\n'}
+[3.806520] (-) TimerEvent: {}
+[3.899968] (custom_explorer) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.12 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[3.906595] (-) TimerEvent: {}
+[4.006843] (-) TimerEvent: {}
+[4.034941] (custom_explorer) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[4.035099] (custom_explorer) StdoutLine: {'line': b'-- Configured cppcheck include dirs: $<BUILD_INTERFACE:/home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/include>\n'}
+[4.035163] (custom_explorer) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[4.036234] (custom_explorer) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[4.037700] (custom_explorer) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[4.038841] (custom_explorer) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[4.043100] (custom_explorer) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[4.043198] (custom_explorer) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[4.044143] (custom_explorer) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[4.046066] (custom_explorer) StdoutLine: {'line': b'-- Configuring done\n'}
+[4.106955] (-) TimerEvent: {}
+[4.120893] (custom_explorer) StdoutLine: {'line': b'-- Generating done\n'}
+[4.124387] (custom_explorer) StdoutLine: {'line': b'-- Build files have been written to: /home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/build/custom_explorer\n'}
+[4.132280] (custom_explorer) CommandEnded: {'returncode': 0}
+[4.132799] (custom_explorer) JobProgress: {'identifier': 'custom_explorer', 'progress': 'build'}
+[4.133307] (custom_explorer) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/build/custom_explorer', '--', '-j16', '-l16'], 'cwd': '/home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/build/custom_explorer', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('PYTHON_BASIC_REPL', '1'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en'), ('USER', 'twim'), ('LC_TIME', 'en_US.UTF-8'), ('XDG_SESSION_TYPE', 'x11'), ('GIT_ASKPASS', '/usr/share/antigravity/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('ANTIGRAVITY_CLI_ALIAS', 'agy'), ('HOME', '/home/twim'), ('CHROME_DESKTOP', 'antigravity.desktop'), ('TERM_PROGRAM_VERSION', '1.107.0'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/antigravity.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('PAGER', 'cat'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/antigravity/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'en_US.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/antigravity/antigravity'), ('MANAGERPID', '1867'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('SYSTEMD_EXEC_PID', '2124'), ('BUNDLED_DEBUGPY_PATH', '/home/twim/.antigravity/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/libs/debugpy'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('ANTIGRAVITY_AGENT', '1'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '15324'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'twim'), ('JOURNAL_STREAM', '8:12659'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'twim'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/twim/.local/bin:/opt/ros/humble/bin:/home/twim/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/twim/.antigravity/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/scripts/noConfigScripts'), ('SESSION_MANAGER', 'local/twim:@/tmp/.ICE-unix/2099,unix/twim:/tmp/.ICE-unix/2099'), ('INVOCATION_ID', '95ac1bf6b342484fa6932c125c0f57aa'), ('PAPERSIZE', 'letter'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'en_US.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':1'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/twim/.antigravity/extensions/ms-python.debugpy-2025.18.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-40ebdf2e36d78842.txt'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('PYTHONSTARTUP', '/home/twim/.config/Antigravity/User/workspaceStorage/66224a17a6beea932e8a61205e9a47bf/ms-python.python/pythonrc.py'), ('LC_TELEPHONE', 'en_US.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-edfb9d0f9d.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'en_US.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'en_US.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'en_US.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/build/custom_explorer'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'en_US.UTF-8'), ('LC_PAPER', 'en_US.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[4.165640] (custom_explorer) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/explorer.dir/src/explorer_node.cpp.o\x1b[0m\n'}
+[4.207056] (-) TimerEvent: {}
+[4.307345] (-) TimerEvent: {}
+[4.407778] (-) TimerEvent: {}
+[4.508019] (-) TimerEvent: {}
+[4.608298] (-) TimerEvent: {}
+[4.708573] (-) TimerEvent: {}
+[4.808786] (-) TimerEvent: {}
+[4.909000] (-) TimerEvent: {}
+[5.009299] (-) TimerEvent: {}
+[5.109850] (-) TimerEvent: {}
+[5.210089] (-) TimerEvent: {}
+[5.310363] (-) TimerEvent: {}
+[5.410653] (-) TimerEvent: {}
+[5.510927] (-) TimerEvent: {}
+[5.611204] (-) TimerEvent: {}
+[5.711495] (-) TimerEvent: {}
+[5.811777] (-) TimerEvent: {}
+[5.912054] (-) TimerEvent: {}
+[6.012331] (-) TimerEvent: {}
+[6.112611] (-) TimerEvent: {}
+[6.212963] (-) TimerEvent: {}
+[6.313251] (-) TimerEvent: {}
+[6.413539] (-) TimerEvent: {}
+[6.513813] (-) TimerEvent: {}
+[6.614107] (-) TimerEvent: {}
+[6.714404] (-) TimerEvent: {}
+[6.814763] (-) TimerEvent: {}
+[6.915041] (-) TimerEvent: {}
+[7.015307] (-) TimerEvent: {}
+[7.072774] (custom_explorer) StderrLine: {'line': b'\x1b[01m\x1b[K/home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/src/explorer_node.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid ExplorerNode::navigate_to(double, double)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[7.072986] (custom_explorer) StderrLine: {'line': b'\x1b[01m\x1b[K/home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/src/explorer_node.cpp:58:19:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kusing _pose_type = struct geometry_msgs::msg::PoseStamped_<std::allocator<void> >\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kstruct geometry_msgs::msg::PoseStamped_<std::allocator<void> >\x1b[m\x1b[K\xe2\x80\x99} has no member named \xe2\x80\x98\x1b[01m\x1b[Kposition\x1b[m\x1b[K\xe2\x80\x99\n'}
+[7.073085] (custom_explorer) StderrLine: {'line': b'   58 | \x1b[01;31m\x1b[Kposition\x1b[m\x1b[K.x = x;\n'}
+[7.073166] (custom_explorer) StderrLine: {'line': b'      | \x1b[01;31m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[7.073241] (custom_explorer) StderrLine: {'line': b'\n'}
+[7.073318] (custom_explorer) StderrLine: {'line': b'\x1b[01m\x1b[K/home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/src/explorer_node.cpp:59:19:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kusing _pose_type = struct geometry_msgs::msg::PoseStamped_<std::allocator<void> >\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kstruct geometry_msgs::msg::PoseStamped_<std::allocator<void> >\x1b[m\x1b[K\xe2\x80\x99} has no member named \xe2\x80\x98\x1b[01m\x1b[Kposition\x1b[m\x1b[K\xe2\x80\x99\n'}
+[7.073409] (custom_explorer) StderrLine: {'line': b'   59 | \x1b[01;31m\x1b[Kposition\x1b[m\x1b[K.y = y;\n'}
+[7.073498] (custom_explorer) StderrLine: {'line': b'      | \x1b[01;31m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[7.073581] (custom_explorer) StderrLine: {'line': b'\n'}
+[7.073657] (custom_explorer) StderrLine: {'line': b'\x1b[01m\x1b[K/home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/src/explorer_node.cpp:60:19:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kusing _pose_type = struct geometry_msgs::msg::PoseStamped_<std::allocator<void> >\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kstruct geometry_msgs::msg::PoseStamped_<std::allocator<void> >\x1b[m\x1b[K\xe2\x80\x99} has no member named \xe2\x80\x98\x1b[01m\x1b[Korientation\x1b[m\x1b[K\xe2\x80\x99\n'}
+[7.073738] (custom_explorer) StderrLine: {'line': b'   60 | \x1b[01;31m\x1b[Korientation\x1b[m\x1b[K.w = 1.0;\n'}
+[7.073815] (custom_explorer) StderrLine: {'line': b'      | \x1b[01;31m\x1b[K^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[7.073891] (custom_explorer) StderrLine: {'line': b'\n'}
+[7.115415] (-) TimerEvent: {}
+[7.215698] (-) TimerEvent: {}
+[7.315975] (-) TimerEvent: {}
+[7.416255] (-) TimerEvent: {}
+[7.516537] (-) TimerEvent: {}
+[7.616822] (-) TimerEvent: {}
+[7.717108] (-) TimerEvent: {}
+[7.817388] (-) TimerEvent: {}
+[7.917681] (-) TimerEvent: {}
+[8.017967] (-) TimerEvent: {}
+[8.118251] (-) TimerEvent: {}
+[8.218524] (-) TimerEvent: {}
+[8.318795] (-) TimerEvent: {}
+[8.419068] (-) TimerEvent: {}
+[8.519359] (-) TimerEvent: {}
+[8.619650] (-) TimerEvent: {}
+[8.719938] (-) TimerEvent: {}
+[8.820222] (-) TimerEvent: {}
+[8.920551] (-) TimerEvent: {}
+[9.020825] (-) TimerEvent: {}
+[9.121103] (-) TimerEvent: {}
+[9.193389] (custom_explorer) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/explorer.dir/build.make:76: CMakeFiles/explorer.dir/src/explorer_node.cpp.o] Error 1\n'}
+[9.193626] (custom_explorer) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/explorer.dir/all] Error 2\n'}
+[9.193706] (custom_explorer) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Error 2\n'}
+[9.195134] (custom_explorer) CommandEnded: {'returncode': 2}
+[9.221202] (-) TimerEvent: {}
+[9.321435] (-) TimerEvent: {}
+[9.421730] (-) TimerEvent: {}
+[9.457064] (custom_explorer) JobEnded: {'identifier': 'custom_explorer', 'rc': 2}
+[9.457873] (-) EventReactorShutdown: {}

@@ -1,0 +1,1 @@
+/home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/build/custom_explorer/ament_cmake_environment_hooks/local_setup.sh

@@ -1,0 +1,72 @@
+[0.020s] Invoking command in '/home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/build/custom_explorer': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/install/custom_explorer
+[0.825s] -- The C compiler identification is GNU 11.4.0
+[1.676s] -- The CXX compiler identification is GNU 11.4.0
+[1.734s] -- Detecting C compiler ABI info
+[1.843s] -- Detecting C compiler ABI info - done
+[1.849s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.849s] -- Detecting C compile features
+[1.867s] -- Detecting C compile features - done
+[1.876s] -- Detecting CXX compiler ABI info
+[1.956s] -- Detecting CXX compiler ABI info - done
+[1.962s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.962s] -- Detecting CXX compile features
+[1.962s] -- Detecting CXX compile features - done
+[2.020s] -- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+[2.217s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[2.398s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[2.510s] -- Found rclcpp: 16.0.12 (/opt/ros/humble/share/rclcpp/cmake)
+[2.664s] -- Found rosidl_generator_c: 3.1.6 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[2.669s] -- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[2.678s] -- Found rosidl_generator_cpp: 3.1.6 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[2.691s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.718s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.833s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[2.838s] -- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[3.151s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[3.172s] -- Found FastRTPS: /opt/ros/humble/include  
+[3.202s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[3.247s] -- Looking for pthread.h
+[3.315s] -- Looking for pthread.h - found
+[3.315s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[3.375s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[3.375s] -- Found Threads: TRUE  
+[3.497s] -- Found rclcpp_action: 16.0.12 (/opt/ros/humble/share/rclcpp_action/cmake)
+[3.552s] -- Found nav_msgs: 4.8.0 (/opt/ros/humble/share/nav_msgs/cmake)
+[3.610s] -- Found nav2_msgs: 1.1.18 (/opt/ros/humble/share/nav2_msgs/cmake)
+[3.665s] -- Found tf2_geometry_msgs: 0.25.12 (/opt/ros/humble/share/tf2_geometry_msgs/cmake)
+[3.714s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+[3.715s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[3.715s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[3.900s] -- Found ament_lint_auto: 0.12.12 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[4.035s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[4.035s] -- Configured cppcheck include dirs: $<BUILD_INTERFACE:/home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/include>
+[4.035s] -- Configured cppcheck exclude dirs and/or files: 
+[4.036s] -- Added test 'flake8' to check Python code syntax and style conventions
+[4.038s] -- Added test 'lint_cmake' to check CMake code style
+[4.039s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[4.043s] -- Added test 'uncrustify' to check C / C++ code style
+[4.043s] -- Configured uncrustify additional arguments: 
+[4.044s] -- Added test 'xmllint' to check XML markup files
+[4.046s] -- Configuring done
+[4.121s] -- Generating done
+[4.124s] -- Build files have been written to: /home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/build/custom_explorer
+[4.132s] Invoked command in '/home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/build/custom_explorer' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/install/custom_explorer
+[4.133s] Invoking command in '/home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/build/custom_explorer': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/build/custom_explorer -- -j16 -l16
+[4.165s] [ 50%] [32mBuilding CXX object CMakeFiles/explorer.dir/src/explorer_node.cpp.o[0m
+[7.073s] [01m[K/home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/src/explorer_node.cpp:[m[K In member function ‘[01m[Kvoid ExplorerNode::navigate_to(double, double)[m[K’:
+[7.073s] [01m[K/home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/src/explorer_node.cpp:58:19:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing _pose_type = struct geometry_msgs::msg::PoseStamped_<std::allocator<void> >[m[K’ {aka ‘[01m[Kstruct geometry_msgs::msg::PoseStamped_<std::allocator<void> >[m[K’} has no member named ‘[01m[Kposition[m[K’
+[7.073s]    58 | [01;31m[Kposition[m[K.x = x;
+[7.073s]       | [01;31m[K^~~~~~~~[m[K
+[7.073s] 
+[7.073s] [01m[K/home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/src/explorer_node.cpp:59:19:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing _pose_type = struct geometry_msgs::msg::PoseStamped_<std::allocator<void> >[m[K’ {aka ‘[01m[Kstruct geometry_msgs::msg::PoseStamped_<std::allocator<void> >[m[K’} has no member named ‘[01m[Kposition[m[K’
+[7.073s]    59 | [01;31m[Kposition[m[K.y = y;
+[7.073s]       | [01;31m[K^~~~~~~~[m[K
+[7.073s] 
+[7.073s] [01m[K/home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/src/explorer_node.cpp:60:19:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing _pose_type = struct geometry_msgs::msg::PoseStamped_<std::allocator<void> >[m[K’ {aka ‘[01m[Kstruct geometry_msgs::msg::PoseStamped_<std::allocator<void> >[m[K’} has no member named ‘[01m[Korientation[m[K’
+[7.074s]    60 | [01;31m[Korientation[m[K.w = 1.0;
+[7.074s]       | [01;31m[K^~~~~~~~~~~[m[K
+[7.074s] 
+[9.193s] gmake[2]: *** [CMakeFiles/explorer.dir/build.make:76: CMakeFiles/explorer.dir/src/explorer_node.cpp.o] Error 1
+[9.193s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/explorer.dir/all] Error 2
+[9.194s] gmake: *** [Makefile:146: all] Error 2
+[9.195s] Invoked command in '/home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/build/custom_explorer' returned '2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/build/custom_explorer -- -j16 -l16

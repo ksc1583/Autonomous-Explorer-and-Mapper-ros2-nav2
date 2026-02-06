@@ -1,0 +1,22 @@
+[35m[1mConsolidate compiler generated dependencies of target explorer[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/explorer.dir/src/explorer_node.cpp.o[0m
+[100%] [32m[1mLinking CXX executable explorer[0m
+[100%] Built target explorer
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/install/custom_explorer/lib/custom_explorer/explorer
+-- Symlinking: /home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/install/custom_explorer/share/ament_index/resource_index/package_run_dependencies/custom_explorer
+-- Symlinking: /home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/install/custom_explorer/share/ament_index/resource_index/parent_prefix_path/custom_explorer
+-- Symlinking: /home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/install/custom_explorer/share/custom_explorer/environment/ament_prefix_path.sh
+-- Symlinking: /home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/install/custom_explorer/share/custom_explorer/environment/ament_prefix_path.dsv
+-- Symlinking: /home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/install/custom_explorer/share/custom_explorer/environment/path.sh
+-- Symlinking: /home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/install/custom_explorer/share/custom_explorer/environment/path.dsv
+-- Symlinking: /home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/install/custom_explorer/share/custom_explorer/local_setup.bash
+-- Symlinking: /home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/install/custom_explorer/share/custom_explorer/local_setup.sh
+-- Symlinking: /home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/install/custom_explorer/share/custom_explorer/local_setup.zsh
+-- Symlinking: /home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/install/custom_explorer/share/custom_explorer/local_setup.dsv
+-- Symlinking: /home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/install/custom_explorer/share/custom_explorer/package.dsv
+-- Symlinking: /home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/install/custom_explorer/share/ament_index/resource_index/packages/custom_explorer
+-- Symlinking: /home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/install/custom_explorer/share/custom_explorer/cmake/custom_explorerConfig.cmake
+-- Symlinking: /home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/install/custom_explorer/share/custom_explorer/cmake/custom_explorerConfig-version.cmake
+-- Symlinking: /home/twim/Documents/GitHub/Autonomous-Explorer-and-Mapper-ros2-nav2/install/custom_explorer/share/custom_explorer/package.xml
