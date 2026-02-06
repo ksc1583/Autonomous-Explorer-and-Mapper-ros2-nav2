@@ -18,7 +18,7 @@ add_executable(explorer src/explorer_node.cpp)
 target_include_directories(explorer PUBLIC
   $<BUILD_INTERFACE:${CMAKE_CURRENT_SOURCE_DIR}/include>
   $<INSTALL_INTERFACE:include>)
-target_compile_features(explorer PUBLIC cxx_std_17)
+target_compile_features(explorer PUBLIC cxx_std_14)
 ament_target_dependencies(explorer
   rclcpp
   rclcpp_action
